@@ -1,0 +1,12 @@
+# Generated intermediate data (recreated by the Makefile)
+data/derived/
+
+# R session and workspace files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
